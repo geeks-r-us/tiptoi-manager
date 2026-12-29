@@ -14,8 +14,6 @@ Anwendung mit entsprechenden Audiodateien und Geräten zu benennen.
 
 ## Status
 
-Version 1.0.0 ist als erster stabiler Stand für GitHub-Releases vorbereitet.
-
 - Katalogimport aus Ravensburger-Service-Seiten mit `.gme`-Links
 - lokale SQLite-Metadatenbank
 - Downloadverwaltung mit atomarem Speichern
@@ -23,7 +21,7 @@ Version 1.0.0 ist als erster stabiler Stand für GitHub-Releases vorbereitet.
 - Geräteerkennung über plattformspezifische Adapter
 - manuelle Zielpfadauswahl
 - Stiftinventar für `.gme`-Dateien
-- Sync-Vorschläge für Installation und Ersetzung
+- Übertragungsvorschau für neue und zu ersetzende Dateien
 - sichere Prüfung von Schreibbarkeit und freiem Speicher
 - bewusst kein automatisches Löschen unbekannter Dateien
 - Sonderregel für Wissen & Quizzen mit automatischem Download und Upload von `WissenManage.gme`
@@ -164,12 +162,12 @@ Details stehen in `docs/build_executables.md`.
 
 ## GitHub Release
 
-Releases werden über Git-Tags im Format `v1.0.0` gebaut. Der Workflow erstellt Tests,
+Releases werden über Git-Tags im Format `v1.1.0` gebaut. Der Workflow erstellt Tests,
 Python-Paketartefakte und native PyInstaller-Artefakte für Linux, macOS und Windows.
 
 ```bash
-git tag -a v1.0.0 -m "tiptoi Manager 1.0.0"
-git push origin v1.0.0
+git tag -a v1.1.0 -m "tiptoi Manager 1.1.0"
+git push origin v1.1.0
 ```
 
 Die Release-Checkliste steht in `docs/release.md`, Änderungen in `CHANGELOG.md`.

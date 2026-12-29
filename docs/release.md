@@ -26,11 +26,11 @@ python packaging/build_executable.py
 
 ## Release erstellen
 
-Für Version 1.0.0:
+Für Version 1.1.0:
 
 ```bash
-git tag -a v1.0.0 -m "tiptoi Manager 1.0.0"
-git push origin v1.0.0
+git tag -a v1.1.0 -m "tiptoi Manager 1.1.0"
+git push origin v1.1.0
 ```
 
 Der Workflow `.github/workflows/release.yml` baut danach:
@@ -46,4 +46,4 @@ Die Artefakte werden an den GitHub Release gehängt.
 
 - GitHub Release Notes prüfen.
 - Artefakte auf mindestens einer Zielplattform herunterladen und starten.
-- Falls nötig, Hotfix als `v1.0.1` vorbereiten.
+- Falls nötig, Hotfix als `v1.1.1` vorbereiten.

@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "tiptoi-manager"
-version = "1.0.0"
+version = "1.1.0"
 description = "Cross-platform desktop manager for tiptoi audio files"
 readme = "README.md"
 requires-python = ">=3.12"
